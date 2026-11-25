@@ -1,20 +1,23 @@
 # motor_viajes.py
-# Version 1: tu metes los datos del viaje a mano y el motor te dice si conviene.
-# No toca la app de conductor. Solo hace cuentas.
+# Le meto los datos de una oferta de viaje y me dice si me conviene o no.
+# No se conecta a la app de conductor, solo hace las cuentas.
+#
+# La funcion evaluar_viaje() es la misma que uso en el analisis
+# (analisis/preparar_datos.py), asi el motor y los numeros del README
+# salen de la misma cuenta.
 
-# --- Umbral ajustable ---
-# Cuanto quieres ganar, como minimo, por cada kilometro que manejas
-# (contando el camino hasta el pasajero). Cambia este numero a tu gusto.
-GANANCIA_MINIMA_POR_KM = 5.0  # pesos por km
+# Lo minimo que quiero que me quede por cada km manejado, ya quitando
+# la gasolina y contando el camino hasta el pasajero.
+GANANCIA_MINIMA_POR_KM = 10.0  # pesos por km
 
 
 def evaluar_viaje(tarifa, km_recogida, km_viaje, rendimiento, precio_litro):
-    """Hace las cuentas de un viaje y regresa un diccionario con los resultados."""
-    km_totales = km_recogida + km_viaje
-    litros = km_totales / rendimiento          # cuantos litros gastas
-    costo_gasolina = litros * precio_litro      # cuanto te cuesta esa gasolina
-    ganancia = tarifa - costo_gasolina          # lo que te queda
-    ganancia_por_km = ganancia / km_totales     # lo que te queda por cada km
+    """Saca las cuentas de un viaje y regresa los resultados en un diccionario."""
+    km_totales = km_recogida + km_viaje         # lo que manejo de verdad
+    litros = km_totales / rendimiento           # litros que gasto
+    costo_gasolina = litros * precio_litro      # lo que me cuesta esa gasolina
+    ganancia = tarifa - costo_gasolina          # lo que me queda
+    ganancia_por_km = ganancia / km_totales     # lo que me queda por km
     aceptar = ganancia_por_km >= GANANCIA_MINIMA_POR_KM
     return {
         "km_totales": km_totales,
@@ -26,7 +29,7 @@ def evaluar_viaje(tarifa, km_recogida, km_viaje, rendimiento, precio_litro):
 
 
 def pedir_numero(pregunta):
-    """Pregunta un numero y vuelve a preguntar si escribes algo que no es numero."""
+    """Pide un numero; si escribo otra cosa, me lo vuelve a pedir."""
     while True:
         texto = input(pregunta)
         try:

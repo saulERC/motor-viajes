@@ -1,0 +1,487 @@
+fecha,dia,hora,zona_origen,zona_destino,tarifa,km_recogida,km_viaje,minutos,aceptado,calif_pasajero,precio_gasolina,notas
+2026-11-02,lunes,07:16,Las Americas,Aeropuerto,150,1.7,10.9,35,si,4.84,24.35,
+2026-11-02,lunes,08:12,Aeropuerto,Garcia Gineres,111,1.8,5.8,21,si,4.68,24.35,
+2026-11-02,lunes,08:46,Garcia Gineres,Altabrisa,97,1.6,7.2,24,si,4.81,24.35,
+2026-11-02,lunes,09:26,Altabrisa,Temozon Norte,94,0.5,8.6,21,si,4.77,24.35,
+2026-11-02,lunes,10:04,Temozon Norte,Kanasin,94,2.9,8.9,23,no,4.59,24.35,
+2026-11-02,lunes,10:05,Temozon Norte,Francisco de Montejo,98,2.0,9.9,25,no,4.78,24.35,tarifa baja
+2026-11-02,lunes,10:09,Temozon Norte,Kanasin,74,2.5,6.4,19,no,4.82,24.35,zona lejana sin regreso
+2026-11-02,lunes,10:13,Temozon Norte,Pacabtun,80,0.4,8.5,23,no,4.94,24.35,
+2026-11-02,lunes,10:16,Temozon Norte,Cholul,88,3.0,8.2,21,no,4.87,24.35,recogida lejos
+2026-11-02,lunes,10:20,Temozon Norte,Caucel,76,3.4,6.2,18,no,4.73,24.35,recogida lejos
+2026-11-02,lunes,10:23,Temozon Norte,Cholul,83,0.9,7.3,17,si,4.68,24.35,
+2026-11-02,lunes,11:04,Cholul,Pacabtun,112,3.4,11.9,28,no,4.87,24.35,zona lejana sin regreso
+2026-11-02,lunes,11:08,Cholul,Caucel,86,0.8,8.4,22,no,4.76,24.35,tarifa baja
+2026-11-02,lunes,11:11,Cholul,Temozon Norte,81,1.6,6.9,17,si,4.86,24.35,trafico pesado
+2026-11-02,lunes,11:55,Temozon Norte,Itzimna,83,1.4,8.5,20,si,4.97,24.35,
+2026-11-02,lunes,12:25,Itzimna,Chuburna,63,1.1,4.5,13,si,4.77,24.35,propina $30
+2026-11-02,lunes,12:45,Chuburna,Las Americas,95,2.4,9.2,23,si,4.77,24.35,
+2026-11-02,lunes,13:21,Las Americas,Paseo de Montejo,115,1.7,11.0,33,no,4.75,24.35,zona lejana sin regreso
+2026-11-02,lunes,13:25,Las Americas,Temozon Norte,88,1.4,6.7,21,si,4.88,24.35,
+2026-11-02,lunes,13:59,Temozon Norte,Paseo de Montejo,133,1.7,11.3,36,si,4.61,24.35,
+2026-11-02,lunes,14:42,Paseo de Montejo,Itzimna,56,2.1,3.3,14,si,4.67,24.35,
+2026-11-02,lunes,15:13,Itzimna,Francisco de Montejo,76,0.7,7.3,17,si,4.77,24.35,trafico pesado
+2026-11-02,lunes,15:40,Francisco de Montejo,Aeropuerto,95,0.6,5.5,14,si,4.82,24.35,
+2026-11-02,lunes,16:06,Aeropuerto,Centro,96,0.8,6.0,16,si,4.84,24.35,
+2026-11-03,martes,08:20,Las Americas,Chuburna,109,1.8,8.1,28,si,4.73,24.33,
+2026-11-03,martes,09:03,Chuburna,Altabrisa,62,1.8,5.4,16,no,4.6,24.33,recogida lejos
+2026-11-03,martes,09:06,Chuburna,Juan Pablo II,86,1.5,7.8,20,si,4.78,24.33,
+2026-11-03,martes,09:44,Juan Pablo II,Chuburna,69,0.8,5.7,15,si,4.78,24.33,
+2026-11-03,martes,10:25,Chuburna,Paseo de Montejo,68,3.3,5.6,15,no,4.84,24.33,zona lejana sin regreso
+2026-11-03,martes,10:29,Chuburna,Altabrisa,55,0.7,4.5,11,si,4.84,24.33,
+2026-11-03,martes,11:01,Altabrisa,Pacabtun,72,0.6,6.0,17,si,4.82,24.33,
+2026-11-03,martes,11:38,Pacabtun,Kanasin,78,3.4,6.5,16,no,4.86,24.33,zona lejana sin regreso
+2026-11-03,martes,11:40,Pacabtun,Altabrisa,70,3.2,5.9,15,no,4.7,24.33,recogida lejos
+2026-11-03,martes,11:43,Pacabtun,Pacabtun,51,2.9,3.3,9,no,4.89,24.33,zona lejana sin regreso
+2026-11-03,martes,11:45,Pacabtun,Aeropuerto,94,3.0,5.7,15,si,4.94,24.33,
+2026-11-03,martes,12:27,Aeropuerto,Pacabtun,89,0.8,5.1,14,si,4.85,24.33,
+2026-11-03,martes,13:04,Pacabtun,Las Americas,109,1.3,10.0,31,si,4.99,24.33,
+2026-11-03,martes,14:01,Las Americas,Temozon Norte,128,3.4,10.2,31,no,4.79,24.33,recogida lejos
+2026-11-03,martes,14:03,Las Americas,Itzimna,105,2.5,8.2,27,si,4.84,24.33,
+2026-11-03,martes,14:56,Itzimna,Paseo de Montejo,64,1.9,3.3,14,si,4.78,24.33,
+2026-11-03,martes,15:37,Paseo de Montejo,Aeropuerto,92,2.1,6.2,16,si,4.93,24.33,
+2026-11-03,martes,16:03,Aeropuerto,Centro,95,2.7,6.7,17,si,4.57,24.33,
+2026-11-03,martes,16:40,Centro,Itzimna,52,1.4,4.1,12,si,5.0,24.33,
+2026-11-03,martes,17:09,Itzimna,Altabrisa,69,2.7,5.4,13,no,4.62,24.33,recogida lejos
+2026-11-03,martes,17:12,Itzimna,Garcia Gineres,44,1.2,2.4,7,si,4.83,24.33,
+2026-11-03,martes,17:45,Garcia Gineres,Aeropuerto,103,1.4,6.5,19,si,4.73,24.33,
+2026-11-04,miercoles,09:06,Altabrisa,Aeropuerto,85,1.2,4.1,11,si,4.67,24.37,
+2026-11-04,miercoles,09:38,Aeropuerto,Fracc. del Parque,72,2.4,2.4,11,si,4.74,24.37,
+2026-11-04,miercoles,10:04,Fracc. del Parque,Pacabtun,55,2.1,4.6,14,no,5.0,24.37,
+2026-11-04,miercoles,10:06,Fracc. del Parque,Chuburna,56,2.6,3.9,12,si,5.0,24.37,
+2026-11-04,miercoles,10:40,Chuburna,Centro,65,3.3,5.6,16,no,4.76,24.37,
+2026-11-04,miercoles,10:43,Chuburna,Aeropuerto,75,2.9,3.7,12,si,4.94,24.37,
+2026-11-04,miercoles,11:13,Aeropuerto,Temozon Norte,109,2.9,7.5,20,si,4.73,24.37,
+2026-11-04,miercoles,11:53,Temozon Norte,Plaza Altabrisa,99,2.2,10.5,26,no,4.71,24.37,recogida lejos
+2026-11-04,miercoles,11:55,Temozon Norte,Juan Pablo II,93,3.1,9.3,24,no,4.91,24.37,
+2026-11-04,miercoles,11:57,Temozon Norte,Temozon Norte,42,3.1,2.2,9,no,4.84,24.37,zona lejana sin regreso
+2026-11-04,miercoles,12:00,Temozon Norte,Plaza Altabrisa,89,0.9,8.2,22,si,4.81,24.37,
+2026-11-04,miercoles,12:48,Plaza Altabrisa,Francisco de Montejo,80,1.3,6.5,16,si,4.76,24.37,
+2026-11-04,miercoles,13:32,Francisco de Montejo,Itzimna,75,1.0,5.7,20,si,4.67,24.37,propina $30
+2026-11-04,miercoles,14:14,Itzimna,Altabrisa,87,0.9,6.8,23,si,4.83,24.37,propina $20
+2026-11-04,miercoles,14:43,Altabrisa,Centro,114,1.2,9.1,27,si,4.9,24.37,
+2026-11-04,miercoles,15:29,Centro,Paseo de Montejo,41,1.9,2.2,9,si,5.0,24.37,
+2026-11-04,miercoles,15:59,Paseo de Montejo,Temozon Norte,99,2.7,9.4,23,no,4.88,24.37,tarifa baja
+2026-11-04,miercoles,16:00,Paseo de Montejo,Juan Pablo II,84,0.8,9.0,22,no,4.76,24.37,
+2026-11-04,miercoles,16:01,Paseo de Montejo,Francisco de Montejo,94,1.2,9.1,22,no,4.73,24.37,zona lejana sin regreso
+2026-11-04,miercoles,16:05,Paseo de Montejo,Aeropuerto,87,1.5,5.3,15,si,4.84,24.37,lluvia
+2026-11-04,miercoles,16:36,Aeropuerto,Juan Pablo II,85,2.1,4.4,14,si,5.0,24.37,
+2026-11-04,miercoles,17:01,Juan Pablo II,Aeropuerto,111,1.6,7.7,20,si,4.75,24.37,
+2026-11-04,miercoles,17:43,Aeropuerto,Francisco de Montejo,82,1.6,4.5,14,si,4.86,24.37,
+2026-11-04,miercoles,18:23,Francisco de Montejo,Temozon Norte,120,0.9,8.3,26,si,4.82,24.37,
+2026-11-05,jueves,09:16,Kanasin,Aeropuerto,76,1.0,3.6,11,si,4.71,24.3,
+2026-11-05,jueves,09:38,Aeropuerto,Centro,99,1.1,6.3,16,si,4.92,24.3,
+2026-11-05,jueves,10:18,Centro,Centro,43,3.4,2.8,9,no,4.89,24.3,
+2026-11-05,jueves,10:19,Centro,Pacabtun,70,1.2,7.2,19,si,4.85,24.3,
+2026-11-05,jueves,10:55,Pacabtun,Centro,69,3.0,5.6,15,no,4.79,24.3,
+2026-11-05,jueves,10:56,Pacabtun,Plaza Altabrisa,70,3.4,7.2,17,no,4.81,24.3,zona lejana sin regreso
+2026-11-05,jueves,10:58,Pacabtun,Centro,78,0.6,7.0,18,si,4.68,24.3,
+2026-11-05,jueves,11:35,Centro,Pacabtun,62,0.7,5.9,15,si,4.78,24.3,
+2026-11-05,jueves,12:09,Pacabtun,Las Americas,90,2.0,8.9,21,no,4.85,24.3,zona lejana sin regreso
+2026-11-05,jueves,12:10,Pacabtun,Juan Pablo II,98,2.8,8.8,21,no,4.87,24.3,zona lejana sin regreso
+2026-11-05,jueves,12:12,Pacabtun,Aeropuerto,74,3.4,2.8,9,no,4.69,24.3,zona lejana sin regreso
+2026-11-05,jueves,12:13,Pacabtun,Juan Pablo II,71,1.6,6.3,16,no,4.76,24.3,tarifa baja
+2026-11-05,jueves,12:16,Pacabtun,Aeropuerto,78,0.9,3.4,9,si,4.72,24.3,
+2026-11-05,jueves,12:46,Aeropuerto,Aeropuerto,66,0.4,1.7,6,si,4.65,24.3,
+2026-11-05,jueves,12:56,Aeropuerto,Altabrisa,83,0.4,3.9,10,si,4.88,24.3,espera 5 min
+2026-11-05,jueves,13:18,Altabrisa,Altabrisa,65,1.3,3.9,15,si,4.71,24.3,
+2026-11-05,jueves,13:50,Altabrisa,Aeropuerto,93,3.5,4.6,18,no,4.91,24.3,zona lejana sin regreso
+2026-11-05,jueves,13:52,Altabrisa,Pacabtun,63,2.1,4.0,15,si,4.82,24.3,
+2026-11-05,jueves,14:32,Pacabtun,Plaza Altabrisa,80,1.2,5.7,18,si,4.76,24.3,
+2026-11-05,jueves,15:09,Plaza Altabrisa,Las Americas,106,2.5,11.1,27,no,4.77,24.3,zona lejana sin regreso
+2026-11-05,jueves,15:12,Plaza Altabrisa,Fracc. del Parque,77,3.1,6.4,17,no,4.9,24.3,zona lejana sin regreso
+2026-11-05,jueves,15:15,Plaza Altabrisa,Juan Pablo II,55,1.6,3.6,11,si,4.68,24.3,
+2026-11-05,jueves,15:40,Juan Pablo II,Francisco de Montejo,76,0.5,7.6,18,si,4.72,24.3,
+2026-11-06,viernes,11:03,Centro,Altabrisa,78,3.1,8.2,19,no,4.73,24.37,recogida lejos
+2026-11-06,viernes,11:04,Centro,Kanasin,85,1.7,8.1,22,si,4.89,24.37,
+2026-11-06,viernes,11:38,Kanasin,Centro,77,3.0,8.1,22,no,4.59,24.37,
+2026-11-06,viernes,11:40,Kanasin,Centro,86,1.8,9.6,23,no,4.94,24.37,
+2026-11-06,viernes,11:41,Kanasin,Garcia Gineres,60,3.3,5.6,14,no,4.82,24.37,zona lejana sin regreso
+2026-11-06,viernes,11:44,Kanasin,Juan Pablo II,47,3.3,3.5,13,no,4.83,24.37,
+2026-11-06,viernes,11:47,Kanasin,Paseo de Montejo,79,1.2,7.4,18,no,4.73,24.37,
+2026-11-06,viernes,11:50,Kanasin,Paseo de Montejo,78,1.5,7.4,21,no,4.88,24.37,tarifa baja
+2026-11-06,viernes,11:53,Kanasin,Caucel,86,1.4,8.3,21,no,4.76,24.37,recogida lejos
+2026-11-06,viernes,11:56,Kanasin,Kanasin,49,1.8,3.4,10,si,4.93,24.37,
+2026-11-06,viernes,12:21,Kanasin,Aeropuerto,84,0.5,3.9,12,si,4.83,24.37,
+2026-11-06,viernes,12:39,Aeropuerto,Centro,105,3.1,6.7,15,si,4.83,24.37,
+2026-11-06,viernes,13:26,Centro,Altabrisa,101,2.5,8.1,27,si,4.87,24.37,propina $30
+2026-11-06,viernes,14:06,Altabrisa,Kanasin,74,0.7,4.5,18,si,4.95,24.37,espera 5 min
+2026-11-06,viernes,14:45,Kanasin,Caucel,109,1.6,8.8,29,si,4.68,24.37,
+2026-11-06,viernes,15:22,Caucel,Altabrisa,91,0.9,9.5,21,no,4.62,24.37,
+2026-11-06,viernes,15:24,Caucel,Pacabtun,94,1.7,10.3,26,no,4.72,24.37,tarifa baja
+2026-11-06,viernes,15:26,Caucel,Itzimna,83,0.7,8.2,19,no,5.0,24.37,zona lejana sin regreso
+2026-11-06,viernes,15:27,Caucel,Garcia Gineres,78,2.1,8.3,21,no,4.99,24.37,
+2026-11-06,viernes,15:30,Caucel,Pacabtun,68,1.2,6.7,16,no,4.77,24.37,tarifa baja
+2026-11-06,viernes,15:33,Caucel,Temozon Norte,82,1.3,7.0,18,si,4.88,24.37,
+2026-11-06,viernes,16:09,Temozon Norte,Fracc. del Parque,77,0.5,7.6,18,si,4.65,24.37,
+2026-11-06,viernes,16:34,Fracc. del Parque,Paseo de Montejo,76,0.6,7.5,18,si,4.95,24.37,
+2026-11-06,viernes,17:18,Paseo de Montejo,Aeropuerto,95,0.7,6.3,15,si,4.79,24.37,
+2026-11-06,viernes,17:38,Aeropuerto,Chuburna,86,3.0,4.2,13,si,4.81,24.37,
+2026-11-06,viernes,18:03,Chuburna,Itzimna,84,1.9,5.5,20,si,4.76,24.37,
+2026-11-06,viernes,18:38,Itzimna,Francisco de Montejo,112,2.8,8.1,28,si,4.92,24.37,
+2026-11-06,viernes,19:29,Francisco de Montejo,Temozon Norte,98,0.9,6.6,22,si,4.78,24.37,
+2026-11-06,viernes,20:00,Temozon Norte,Garcia Gineres,125,3.5,8.5,28,no,4.65,24.37,recogida lejos
+2026-11-06,viernes,20:01,Temozon Norte,Juan Pablo II,105,2.9,6.2,22,si,4.79,24.37,
+2026-11-07,sabado,12:13,Paseo de Montejo,Altabrisa,87,2.7,7.9,21,no,4.72,24.32,zona lejana sin regreso
+2026-11-07,sabado,12:15,Paseo de Montejo,Caucel,96,0.7,10.1,23,si,4.91,24.32,
+2026-11-07,sabado,12:51,Caucel,Chuburna,102,3.0,9.6,24,no,4.99,24.32,recogida lejos
+2026-11-07,sabado,12:54,Caucel,Fracc. del Parque,94,2.8,8.2,20,no,4.77,24.32,zona lejana sin regreso
+2026-11-07,sabado,12:55,Caucel,Caucel,44,3.3,1.8,9,no,4.85,24.32,zona lejana sin regreso
+2026-11-07,sabado,12:58,Caucel,Centro,117,2.8,12.9,32,no,4.87,24.32,tarifa baja
+2026-11-07,sabado,13:01,Caucel,Pacabtun,103,2.3,8.7,28,si,4.82,24.32,
+2026-11-07,sabado,13:40,Pacabtun,Aeropuerto,95,2.4,5.3,18,si,4.84,24.32,
+2026-11-07,sabado,14:08,Aeropuerto,Paseo de Montejo,100,1.1,5.3,17,si,4.66,24.32,lluvia
+2026-11-07,sabado,14:47,Paseo de Montejo,Temozon Norte,113,1.7,9.1,30,si,4.9,24.32,
+2026-11-07,sabado,15:26,Temozon Norte,Centro,104,0.5,10.3,23,si,4.76,24.32,
+2026-11-07,sabado,15:53,Centro,Itzimna,59,3.1,4.7,13,no,4.86,24.32,recogida lejos
+2026-11-07,sabado,15:54,Centro,Kanasin,78,0.7,8.2,21,no,4.74,24.32,
+2026-11-07,sabado,15:55,Centro,Kanasin,73,2.6,7.3,19,no,4.8,24.32,tarifa baja
+2026-11-07,sabado,15:59,Centro,Centro,46,3.1,2.7,8,no,4.57,24.32,recogida lejos
+2026-11-07,sabado,16:01,Centro,Pacabtun,63,1.3,5.3,13,si,4.64,24.32,
+2026-11-07,sabado,16:38,Pacabtun,Aeropuerto,80,2.9,4.7,13,si,4.95,24.32,
+2026-11-07,sabado,17:17,Aeropuerto,Centro,108,1.2,7.1,17,si,5.0,24.32,
+2026-11-07,sabado,18:01,Centro,Caucel,152,3.5,13.1,38,no,4.99,24.32,recogida lejos
+2026-11-07,sabado,18:03,Centro,Centro,68,0.8,3.3,12,si,4.93,24.32,
+2026-11-07,sabado,18:25,Centro,Temozon Norte,127,3.1,9.4,30,si,4.98,24.32,
+2026-11-07,sabado,19:18,Temozon Norte,Centro,156,2.2,13.1,38,si,4.86,24.32,
+2026-11-07,sabado,20:05,Centro,Pacabtun,93,3.1,5.4,18,si,4.86,24.32,
+2026-11-07,sabado,20:40,Pacabtun,Plaza Altabrisa,114,3.2,7.5,23,no,4.77,24.32,
+2026-11-07,sabado,20:41,Pacabtun,Paseo de Montejo,87,1.8,5.5,18,si,4.82,24.32,
+2026-11-07,sabado,21:28,Paseo de Montejo,Francisco de Montejo,112,0.8,7.5,19,si,4.78,24.32,trafico pesado
+2026-11-07,sabado,21:55,Francisco de Montejo,Centro,136,3.1,9.0,24,si,4.92,24.32,
+2026-11-08,domingo,09:20,Altabrisa,Altabrisa,41,3.1,1.6,9,si,4.89,24.21,
+2026-11-08,domingo,09:41,Altabrisa,Centro,76,1.5,7.2,18,si,4.88,24.21,
+2026-11-08,domingo,10:28,Centro,Centro,50,2.3,3.7,10,no,4.83,24.21,recogida lejos
+2026-11-08,domingo,10:30,Centro,Pacabtun,69,3.0,6.4,15,si,4.88,24.21,
+2026-11-08,domingo,11:01,Pacabtun,Paseo de Montejo,64,2.5,5.6,15,no,4.85,24.21,
+2026-11-08,domingo,11:02,Pacabtun,Aeropuerto,76,3.0,3.4,10,si,4.69,24.21,
+2026-11-08,domingo,11:30,Aeropuerto,Centro,103,2.4,8.2,22,si,4.97,24.21,
+2026-11-08,domingo,12:21,Centro,Altabrisa,91,2.7,9.6,24,no,4.62,24.21,recogida lejos
+2026-11-08,domingo,12:24,Centro,Itzimna,61,0.4,4.7,13,si,4.81,24.21,
+2026-11-08,domingo,12:55,Itzimna,Aeropuerto,91,3.0,5.3,13,si,4.9,24.21,
+2026-11-08,domingo,13:38,Aeropuerto,Altabrisa,92,2.9,4.8,16,si,4.87,24.21,
+2026-11-08,domingo,14:08,Altabrisa,Fracc. del Parque,72,1.5,4.7,19,si,4.91,24.21,
+2026-11-08,domingo,14:47,Fracc. del Parque,Caucel,108,0.5,8.1,25,si,4.62,24.21,lluvia
+2026-11-08,domingo,15:30,Caucel,Altabrisa,89,2.3,10.0,22,no,4.91,24.21,
+2026-11-08,domingo,15:34,Caucel,Aeropuerto,112,0.9,9.9,24,si,4.98,24.21,
+2026-11-08,domingo,16:22,Aeropuerto,Centro,92,1.9,6.4,18,si,4.76,24.21,
+2026-11-09,lunes,08:14,Juan Pablo II,Garcia Gineres,84,2.3,6.9,24,no,4.75,24.21,zona lejana sin regreso
+2026-11-09,lunes,08:15,Juan Pablo II,Caucel,86,3.5,6.8,23,no,4.84,24.21,
+2026-11-09,lunes,08:19,Juan Pablo II,Centro,101,2.2,9.3,28,si,4.91,24.21,
+2026-11-09,lunes,09:08,Centro,Aeropuerto,105,0.7,7.1,20,si,4.91,24.21,
+2026-11-09,lunes,09:51,Aeropuerto,Garcia Gineres,95,3.2,5.5,16,no,4.83,24.21,tarifa baja
+2026-11-09,lunes,09:52,Aeropuerto,Temozon Norte,101,2.2,7.2,17,si,4.7,24.21,
+2026-11-09,lunes,10:23,Temozon Norte,Garcia Gineres,91,1.7,8.8,21,no,4.91,24.21,zona lejana sin regreso
+2026-11-09,lunes,10:27,Temozon Norte,Centro,97,2.4,10.7,26,no,4.86,24.21,recogida lejos
+2026-11-09,lunes,10:31,Temozon Norte,Las Americas,82,2.1,7.1,17,no,5.0,24.21,
+2026-11-09,lunes,10:32,Temozon Norte,Garcia Gineres,104,3.2,11.1,28,no,4.9,24.21,
+2026-11-09,lunes,10:33,Temozon Norte,Aeropuerto,102,3.4,6.6,18,no,5.0,24.21,zona lejana sin regreso
+2026-11-09,lunes,10:37,Temozon Norte,Aeropuerto,100,2.7,7.5,20,si,4.72,24.21,
+2026-11-09,lunes,11:09,Aeropuerto,Centro,109,0.5,8.0,21,si,4.91,24.21,lluvia
+2026-11-09,lunes,11:53,Centro,Pacabtun,66,1.2,6.4,16,si,4.97,24.21,
+2026-11-09,lunes,12:21,Pacabtun,Las Americas,98,3.0,10.6,25,no,4.8,24.21,zona lejana sin regreso
+2026-11-09,lunes,12:24,Pacabtun,Cholul,87,2.3,9.2,22,no,4.91,24.21,zona lejana sin regreso
+2026-11-09,lunes,12:28,Pacabtun,Juan Pablo II,82,1.2,6.5,17,si,5.0,24.21,
+2026-11-09,lunes,12:57,Juan Pablo II,Garcia Gineres,77,1.9,6.9,17,no,4.81,24.21,tarifa baja
+2026-11-09,lunes,13:01,Juan Pablo II,Las Americas,89,1.4,7.3,22,si,4.62,24.21,
+2026-11-09,lunes,13:37,Las Americas,Caucel,96,1.0,6.9,23,si,4.65,24.21,
+2026-11-09,lunes,14:25,Caucel,Francisco de Montejo,83,2.6,6.9,23,si,4.9,24.21,
+2026-11-09,lunes,14:59,Francisco de Montejo,Plaza Altabrisa,74,3.3,5.6,18,no,4.67,24.21,zona lejana sin regreso
+2026-11-09,lunes,15:02,Francisco de Montejo,Caucel,61,1.8,4.5,13,si,4.56,24.21,
+2026-11-09,lunes,15:44,Caucel,Garcia Gineres,93,0.9,8.5,23,si,4.77,24.21,
+2026-11-09,lunes,16:21,Garcia Gineres,Francisco de Montejo,87,0.5,9.5,22,no,4.84,24.21,
+2026-11-09,lunes,16:22,Garcia Gineres,Fracc. del Parque,68,2.2,5.8,15,no,4.6,24.21,
+2026-11-09,lunes,16:26,Garcia Gineres,Francisco de Montejo,72,1.7,7.6,19,no,4.78,24.21,
+2026-11-09,lunes,16:30,Garcia Gineres,Centro,50,0.6,2.9,9,si,4.96,24.21,
+2026-11-09,lunes,16:59,Centro,Altabrisa,93,1.0,9.3,21,si,4.97,24.21,
+2026-11-10,martes,09:10,Altabrisa,Centro,96,2.0,8.2,20,si,4.83,24.2,
+2026-11-10,martes,09:53,Centro,Aeropuerto,113,2.2,8.1,22,si,4.86,24.2,
+2026-11-10,martes,10:27,Aeropuerto,Altabrisa,98,2.8,5.8,15,si,5.0,24.2,
+2026-11-10,martes,10:55,Altabrisa,Centro,82,1.0,8.2,21,no,4.96,24.2,zona lejana sin regreso
+2026-11-10,martes,10:59,Altabrisa,Paseo de Montejo,85,1.5,7.5,21,si,4.81,24.2,
+2026-11-10,martes,11:42,Paseo de Montejo,Temozon Norte,100,3.1,9.8,23,no,4.71,24.2,tarifa baja
+2026-11-10,martes,11:44,Paseo de Montejo,Itzimna,57,3.4,3.9,11,no,4.77,24.2,tarifa baja
+2026-11-10,martes,11:45,Paseo de Montejo,Las Americas,123,1.3,13.1,29,no,4.75,24.2,
+2026-11-10,martes,11:47,Paseo de Montejo,Fracc. del Parque,65,3.3,6.4,18,no,4.95,24.2,tarifa baja
+2026-11-10,martes,11:51,Paseo de Montejo,Aeropuerto,99,3.1,7.0,18,si,4.96,24.2,
+2026-11-10,martes,12:27,Aeropuerto,Itzimna,83,1.9,4.7,15,si,4.51,24.2,
+2026-11-10,martes,13:06,Itzimna,Fracc. del Parque,76,0.5,5.4,21,si,4.76,24.2,propina $20
+2026-11-10,martes,13:46,Fracc. del Parque,Centro,94,1.4,6.8,23,si,4.76,24.2,
+2026-11-10,martes,14:23,Centro,Temozon Norte,139,0.9,13.0,39,si,4.8,24.2,
+2026-11-10,martes,15:12,Temozon Norte,Paseo de Montejo,90,3.5,8.4,21,no,4.8,24.2,
+2026-11-10,martes,15:13,Temozon Norte,Cholul,90,1.1,9.6,23,si,4.81,24.2,
+2026-11-11,miercoles,07:18,Itzimna,Aeropuerto,107,2.7,5.3,19,si,4.96,24.58,
+2026-11-11,miercoles,08:03,Aeropuerto,Centro,117,0.7,7.7,25,si,4.86,24.58,
+2026-11-11,miercoles,08:37,Centro,Kanasin,93,2.8,8.2,27,si,4.99,24.58,
+2026-11-11,miercoles,09:34,Kanasin,Francisco de Montejo,77,0.8,7.0,18,si,4.56,24.58,
+2026-11-11,miercoles,10:07,Francisco de Montejo,Temozon Norte,71,1.9,7.4,17,si,4.72,24.58,
+2026-11-11,miercoles,10:37,Temozon Norte,Altabrisa,83,1.4,8.1,22,no,4.8,24.58,tarifa baja
+2026-11-11,miercoles,10:38,Temozon Norte,Centro,99,0.7,10.0,23,no,4.81,24.58,recogida lejos
+2026-11-11,miercoles,10:41,Temozon Norte,Aeropuerto,120,1.6,9.3,22,si,4.89,24.58,
+2026-11-11,miercoles,11:21,Aeropuerto,Francisco de Montejo,88,2.7,5.2,15,si,4.81,24.58,
+2026-11-11,miercoles,11:53,Francisco de Montejo,Pacabtun,77,1.8,8.3,19,no,4.69,24.58,
+2026-11-11,miercoles,11:54,Francisco de Montejo,Centro,97,1.3,10.7,25,no,4.87,24.58,tarifa baja
+2026-11-11,miercoles,11:58,Francisco de Montejo,Altabrisa,69,2.7,5.8,16,si,4.8,24.58,
+2026-11-11,miercoles,12:45,Altabrisa,Francisco de Montejo,58,2.5,4.5,13,no,4.88,24.58,
+2026-11-11,miercoles,12:48,Altabrisa,Centro,86,1.1,8.7,21,no,4.85,24.58,
+2026-11-11,miercoles,12:50,Altabrisa,Centro,79,2.1,7.9,21,no,5.0,24.58,tarifa baja
+2026-11-11,miercoles,12:52,Altabrisa,Centro,88,0.4,7.7,20,si,4.72,24.58,
+2026-11-11,miercoles,13:29,Centro,Las Americas,148,1.3,13.2,41,si,4.77,24.58,
+2026-11-11,miercoles,14:37,Las Americas,Caucel,84,0.7,6.7,23,si,4.75,24.58,
+2026-11-11,miercoles,15:14,Caucel,Caucel,45,1.8,2.3,7,si,4.82,24.58,
+2026-11-11,miercoles,15:30,Caucel,Aeropuerto,108,1.6,7.2,18,si,4.7,24.58,
+2026-11-11,miercoles,16:07,Aeropuerto,Cholul,112,2.4,8.2,19,si,4.85,24.58,
+2026-11-11,miercoles,16:53,Cholul,Pacabtun,124,0.5,13.0,29,no,4.85,24.58,
+2026-11-11,miercoles,16:56,Cholul,Chuburna,81,2.4,9.0,21,si,4.67,24.58,
+2026-11-12,jueves,09:00,Temozon Norte,Francisco de Montejo,85,1.5,8.8,20,no,4.57,24.57,zona lejana sin regreso
+2026-11-12,jueves,09:03,Temozon Norte,Centro,111,0.5,11.5,26,no,4.83,24.57,zona lejana sin regreso
+2026-11-12,jueves,09:05,Temozon Norte,Itzimna,102,0.5,9.5,23,si,4.78,24.57,
+2026-11-12,jueves,09:42,Itzimna,Centro,60,2.5,4.2,12,no,4.85,24.57,tarifa baja
+2026-11-12,jueves,09:46,Itzimna,Caucel,88,2.8,9.3,23,no,4.71,24.57,zona lejana sin regreso
+2026-11-12,jueves,09:48,Itzimna,Francisco de Montejo,91,1.2,9.1,21,no,4.82,24.57,zona lejana sin regreso
+2026-11-12,jueves,09:49,Itzimna,Chuburna,57,3.1,4.1,13,no,4.79,24.57,
+2026-11-12,jueves,09:51,Itzimna,Pacabtun,60,2.8,4.5,15,si,4.97,24.57,
+2026-11-12,jueves,10:29,Pacabtun,Aeropuerto,75,0.6,2.9,11,si,4.79,24.57,
+2026-11-12,jueves,10:45,Aeropuerto,Centro,110,3.0,7.4,20,si,4.96,24.57,
+2026-11-12,jueves,11:27,Centro,Altabrisa,69,2.5,7.0,16,si,4.83,24.57,
+2026-11-12,jueves,11:58,Altabrisa,Centro,92,3.1,9.4,21,si,4.85,24.57,
+2026-11-12,jueves,12:35,Centro,Kanasin,89,3.3,9.1,23,no,4.86,24.57,recogida lejos
+2026-11-12,jueves,12:39,Centro,Centro,47,2.8,2.2,7,si,4.75,24.57,
+2026-11-12,jueves,12:56,Centro,Aeropuerto,102,2.3,6.4,16,si,4.76,24.57,trafico pesado
+2026-11-12,jueves,13:31,Aeropuerto,Cholul,155,2.1,12.1,38,si,4.85,24.57,
+2026-11-12,jueves,14:18,Cholul,Centro,125,3.4,11.3,36,no,4.97,24.57,recogida lejos
+2026-11-12,jueves,14:19,Cholul,Garcia Gineres,133,2.8,13.4,39,no,4.91,24.57,tarifa baja
+2026-11-12,jueves,14:21,Cholul,Temozon Norte,126,1.0,11.0,34,si,5.0,24.57,
+2026-11-12,jueves,15:09,Temozon Norte,Juan Pablo II,62,0.8,5.4,13,si,5.0,24.57,
+2026-11-12,jueves,15:42,Juan Pablo II,Caucel,61,3.3,5.4,16,no,4.81,24.57,
+2026-11-12,jueves,15:43,Juan Pablo II,Plaza Altabrisa,54,3.1,4.1,14,no,4.67,24.57,recogida lejos
+2026-11-12,jueves,15:44,Juan Pablo II,Juan Pablo II,47,0.8,2.7,8,si,4.9,24.57,
+2026-11-12,jueves,16:02,Juan Pablo II,Centro,76,1.0,7.9,21,si,4.89,24.57,
+2026-11-12,jueves,16:41,Centro,Francisco de Montejo,89,2.6,9.6,21,no,5.0,24.57,zona lejana sin regreso
+2026-11-12,jueves,16:42,Centro,Chuburna,71,3.4,6.9,20,no,4.89,24.57,recogida lejos
+2026-11-12,jueves,16:43,Centro,Chuburna,67,2.1,5.7,16,si,4.91,24.57,trafico pesado
+2026-11-12,jueves,17:29,Chuburna,Chuburna,38,2.5,1.6,9,si,4.79,24.57,
+2026-11-12,jueves,18:05,Chuburna,Pacabtun,54,1.3,2.0,8,si,4.91,24.57,
+2026-11-12,jueves,18:32,Pacabtun,Garcia Gineres,73,1.8,4.4,15,si,4.77,24.57,
+2026-11-12,jueves,18:58,Garcia Gineres,Plaza Altabrisa,84,0.7,5.3,18,si,4.85,24.57,
+2026-11-13,viernes,11:06,Temozon Norte,Kanasin,61,3.2,5.5,15,no,4.81,24.16,zona lejana sin regreso
+2026-11-13,viernes,11:09,Temozon Norte,Francisco de Montejo,66,2.6,5.4,16,si,4.79,24.16,
+2026-11-13,viernes,11:38,Francisco de Montejo,Altabrisa,53,2.0,3.7,12,no,4.81,24.16,
+2026-11-13,viernes,11:42,Francisco de Montejo,Aeropuerto,85,2.6,4.4,13,si,4.99,24.16,
+2026-11-13,viernes,12:27,Aeropuerto,Temozon Norte,111,1.3,8.4,22,si,4.68,24.16,
+2026-11-13,viernes,12:56,Temozon Norte,Temozon Norte,56,2.6,4.0,12,no,4.86,24.16,recogida lejos
+2026-11-13,viernes,12:57,Temozon Norte,Pacabtun,76,1.5,6.4,16,si,4.82,24.16,
+2026-11-13,viernes,13:34,Pacabtun,Aeropuerto,88,2.2,3.9,13,si,4.96,24.16,
+2026-11-13,viernes,14:05,Aeropuerto,Francisco de Montejo,102,1.0,5.7,20,si,4.96,24.16,
+2026-11-13,viernes,14:34,Francisco de Montejo,Paseo de Montejo,98,2.6,7.0,23,si,4.81,24.16,
+2026-11-13,viernes,15:18,Paseo de Montejo,Kanasin,74,0.9,7.0,20,si,4.59,24.16,
+2026-11-13,viernes,16:04,Kanasin,Caucel,74,1.7,6.1,17,si,4.72,24.16,
+2026-11-13,viernes,16:39,Caucel,Caucel,49,2.7,3.8,11,no,4.88,24.16,
+2026-11-13,viernes,16:42,Caucel,Paseo de Montejo,91,3.3,9.3,24,no,4.87,24.16,
+2026-11-13,viernes,16:45,Caucel,Pacabtun,76,2.8,7.6,19,no,5.0,24.16,recogida lejos
+2026-11-13,viernes,16:47,Caucel,Paseo de Montejo,108,1.6,11.3,26,no,4.77,24.16,recogida lejos
+2026-11-13,viernes,16:50,Caucel,Paseo de Montejo,90,2.0,9.6,22,no,4.95,24.16,tarifa baja
+2026-11-13,viernes,16:53,Caucel,Cholul,94,2.3,8.8,20,no,4.76,24.16,recogida lejos
+2026-11-13,viernes,16:56,Caucel,Aeropuerto,118,2.6,9.7,25,si,4.76,24.16,
+2026-11-13,viernes,17:34,Aeropuerto,Centro,100,1.2,6.6,16,si,4.86,24.16,
+2026-11-13,viernes,18:17,Centro,Pacabtun,98,2.3,6.5,21,si,4.75,24.16,
+2026-11-13,viernes,19:07,Pacabtun,Altabrisa,71,1.3,3.8,16,si,4.73,24.16,
+2026-11-13,viernes,19:36,Altabrisa,Las Americas,103,1.0,7.4,24,si,4.82,24.16,
+2026-11-13,viernes,20:15,Las Americas,Caucel,148,3.2,10.0,30,no,4.84,24.16,tarifa baja
+2026-11-13,viernes,20:19,Las Americas,Pacabtun,143,2.6,10.0,29,si,5.0,24.16,
+2026-11-14,sabado,12:18,Altabrisa,Temozon Norte,95,2.5,9.1,21,si,4.73,24.57,
+2026-11-14,sabado,12:50,Temozon Norte,Aeropuerto,99,3.2,6.7,16,no,4.86,24.57,
+2026-11-14,sabado,12:53,Temozon Norte,Juan Pablo II,97,0.5,9.3,24,si,4.95,24.57,
+2026-11-14,sabado,13:31,Juan Pablo II,Temozon Norte,79,2.0,6.5,24,si,4.9,24.57,
+2026-11-14,sabado,14:11,Temozon Norte,Altabrisa,87,2.0,6.9,22,si,4.75,24.57,
+2026-11-14,sabado,14:48,Altabrisa,Aeropuerto,92,1.0,3.7,14,si,4.65,24.57,
+2026-11-14,sabado,15:08,Aeropuerto,Altabrisa,80,0.4,4.5,11,si,4.7,24.57,
+2026-11-14,sabado,15:23,Altabrisa,Centro,94,1.5,8.7,22,no,4.89,24.57,zona lejana sin regreso
+2026-11-14,sabado,15:27,Altabrisa,Aeropuerto,96,2.1,6.0,16,si,4.51,24.57,
+2026-11-14,sabado,16:07,Aeropuerto,Plaza Altabrisa,82,0.5,5.1,14,si,4.71,24.57,
+2026-11-14,sabado,16:44,Plaza Altabrisa,Centro,72,2.7,6.9,17,no,4.92,24.57,zona lejana sin regreso
+2026-11-14,sabado,16:48,Plaza Altabrisa,Centro,74,0.7,7.5,19,no,4.56,24.57,recogida lejos
+2026-11-14,sabado,16:50,Plaza Altabrisa,Chuburna,57,2.3,4.6,12,no,4.88,24.57,zona lejana sin regreso
+2026-11-14,sabado,16:54,Plaza Altabrisa,Juan Pablo II,57,2.7,4.6,15,no,4.8,24.57,recogida lejos
+2026-11-14,sabado,16:56,Plaza Altabrisa,Paseo de Montejo,80,1.1,7.1,19,si,4.84,24.57,
+2026-11-14,sabado,17:23,Paseo de Montejo,Francisco de Montejo,89,1.1,8.0,22,si,5.0,24.57,
+2026-11-14,sabado,18:07,Francisco de Montejo,Caucel,113,1.7,9.7,31,si,4.77,24.57,
+2026-11-14,sabado,18:56,Caucel,Temozon Norte,82,3.4,5.0,20,no,4.86,24.57,recogida lejos
+2026-11-14,sabado,19:00,Caucel,Paseo de Montejo,135,1.1,12.0,36,si,5.0,24.57,
+2026-11-14,sabado,20:01,Paseo de Montejo,Centro,64,3.0,2.4,9,si,4.92,24.57,
+2026-11-14,sabado,20:33,Centro,Aeropuerto,145,1.5,7.7,26,si,4.82,24.57,
+2026-11-14,sabado,21:15,Aeropuerto,Centro,134,2.6,7.1,17,si,4.89,24.57,
+2026-11-14,sabado,21:50,Centro,Aeropuerto,128,2.5,6.3,15,si,4.84,24.57,
+2026-11-15,domingo,10:03,Paseo de Montejo,Paseo de Montejo,50,2.3,3.3,10,no,4.85,24.49,tarifa baja
+2026-11-15,domingo,10:04,Paseo de Montejo,Temozon Norte,119,3.2,12.4,28,no,4.81,24.49,recogida lejos
+2026-11-15,domingo,10:06,Paseo de Montejo,Caucel,111,1.0,11.1,25,no,4.79,24.49,zona lejana sin regreso
+2026-11-15,domingo,10:07,Paseo de Montejo,Itzimna,47,1.2,2.6,8,si,5.0,24.49,
+2026-11-15,domingo,10:24,Itzimna,Centro,49,1.3,3.5,11,si,5.0,24.49,
+2026-11-15,domingo,11:01,Centro,Paseo de Montejo,38,2.7,2.0,10,no,4.72,24.49,zona lejana sin regreso
+2026-11-15,domingo,11:02,Centro,Fracc. del Parque,68,3.1,6.3,17,no,4.83,24.49,tarifa baja
+2026-11-15,domingo,11:03,Centro,Garcia Gineres,48,2.2,2.7,9,si,4.97,24.49,
+2026-11-15,domingo,11:28,Garcia Gineres,Aeropuerto,91,1.2,5.6,14,si,4.83,24.49,
+2026-11-15,domingo,11:48,Aeropuerto,Temozon Norte,120,2.9,9.0,20,si,4.84,24.49,
+2026-11-15,domingo,12:30,Temozon Norte,Las Americas,76,2.0,6.2,18,si,4.89,24.49,
+2026-11-15,domingo,13:04,Las Americas,Centro,128,1.3,12.8,39,no,4.78,24.49,
+2026-11-15,domingo,13:06,Las Americas,Aeropuerto,117,1.8,7.5,23,si,4.85,24.49,
+2026-11-15,domingo,13:46,Aeropuerto,Centro,103,1.1,6.2,19,si,4.81,24.49,
+2026-11-15,domingo,14:21,Centro,Caucel,109,0.6,9.7,32,si,4.91,24.49,
+2026-11-15,domingo,15:14,Caucel,Altabrisa,69,2.0,6.6,17,no,4.82,24.49,recogida lejos
+2026-11-15,domingo,15:15,Caucel,Pacabtun,82,0.7,7.9,21,si,4.83,24.49,
+2026-11-15,domingo,15:45,Pacabtun,Fracc. del Parque,53,2.7,3.3,10,no,4.67,24.49,
+2026-11-15,domingo,15:47,Pacabtun,Plaza Altabrisa,77,2.1,7.3,19,no,4.6,24.49,recogida lejos
+2026-11-15,domingo,15:51,Pacabtun,Pacabtun,48,1.2,3.3,9,si,4.98,24.49,
+2026-11-15,domingo,16:24,Pacabtun,Garcia Gineres,63,2.0,4.5,13,si,4.6,24.49,
+2026-11-15,domingo,16:58,Garcia Gineres,Las Americas,100,3.2,10.5,23,no,4.88,24.49,zona lejana sin regreso
+2026-11-15,domingo,16:59,Garcia Gineres,Las Americas,105,3.1,11.9,27,no,5.0,24.49,tarifa baja
+2026-11-15,domingo,17:01,Garcia Gineres,Plaza Altabrisa,81,1.2,7.7,21,no,4.97,24.49,tarifa baja
+2026-11-15,domingo,17:04,Garcia Gineres,Aeropuerto,84,1.9,5.0,15,si,4.96,24.49,
+2026-11-16,lunes,08:01,Caucel,Itzimna,124,2.8,10.9,33,no,4.74,24.53,tarifa baja
+2026-11-16,lunes,08:05,Caucel,Pacabtun,89,1.0,7.1,23,si,5.0,24.53,
+2026-11-16,lunes,08:38,Pacabtun,Fracc. del Parque,65,3.3,3.6,15,no,4.91,24.53,zona lejana sin regreso
+2026-11-16,lunes,08:42,Pacabtun,Plaza Altabrisa,84,3.2,5.7,21,no,4.93,24.53,zona lejana sin regreso
+2026-11-16,lunes,08:45,Pacabtun,Centro,83,3.3,5.6,21,no,4.75,24.53,zona lejana sin regreso
+2026-11-16,lunes,08:48,Pacabtun,Francisco de Montejo,79,3.4,6.1,20,no,4.67,24.53,
+2026-11-16,lunes,08:50,Pacabtun,Centro,90,2.8,6.6,23,si,4.82,24.53,lluvia
+2026-11-16,lunes,09:39,Centro,Caucel,117,0.4,11.7,26,si,4.92,24.53,
+2026-11-16,lunes,10:30,Caucel,Aeropuerto,97,2.9,7.2,18,si,4.82,24.53,
+2026-11-16,lunes,11:06,Aeropuerto,Itzimna,81,2.8,4.3,11,si,4.98,24.53,
+2026-11-16,lunes,11:33,Itzimna,Altabrisa,80,0.6,7.5,18,si,4.88,24.53,
+2026-11-16,lunes,12:06,Altabrisa,Centro,96,2.4,9.3,22,no,4.91,24.53,tarifa baja
+2026-11-16,lunes,12:09,Altabrisa,Paseo de Montejo,84,2.8,8.2,19,si,4.62,24.53,
+2026-11-16,lunes,12:38,Paseo de Montejo,Fracc. del Parque,70,0.5,6.4,17,si,4.93,24.53,
+2026-11-16,lunes,13:01,Fracc. del Parque,Itzimna,82,0.9,5.4,20,si,4.87,24.53,
+2026-11-16,lunes,13:41,Itzimna,Garcia Gineres,61,3.4,3.0,14,no,4.94,24.53,recogida lejos
+2026-11-16,lunes,13:42,Itzimna,Las Americas,125,2.5,10.3,32,si,4.76,24.53,
+2026-11-17,martes,08:02,Plaza Altabrisa,Temozon Norte,82,2.1,6.4,19,si,4.57,24.44,
+2026-11-17,martes,08:46,Temozon Norte,Garcia Gineres,98,2.0,8.8,27,no,4.82,24.44,
+2026-11-17,martes,08:48,Temozon Norte,Garcia Gineres,102,1.6,9.4,28,no,4.86,24.44,zona lejana sin regreso
+2026-11-17,martes,08:52,Temozon Norte,Altabrisa,110,1.9,8.2,28,si,4.67,24.44,lluvia
+2026-11-17,martes,09:38,Altabrisa,Las Americas,87,2.8,8.6,20,no,4.78,24.44,zona lejana sin regreso
+2026-11-17,martes,09:39,Altabrisa,Las Americas,83,0.8,8.4,22,no,4.91,24.44,tarifa baja
+2026-11-17,martes,09:42,Altabrisa,Aeropuerto,84,3.0,3.6,10,si,4.73,24.44,
+2026-11-17,martes,10:06,Aeropuerto,Garcia Gineres,97,1.3,7.0,16,si,4.95,24.44,
+2026-11-17,martes,10:34,Garcia Gineres,Francisco de Montejo,79,3.4,7.9,18,no,4.78,24.44,recogida lejos
+2026-11-17,martes,10:37,Garcia Gineres,Centro,52,2.2,3.3,12,si,4.81,24.44,
+2026-11-17,martes,11:09,Centro,Centro,48,2.3,3.4,10,no,4.98,24.44,
+2026-11-17,martes,11:10,Centro,Juan Pablo II,102,1.7,10.8,27,no,4.87,24.44,zona lejana sin regreso
+2026-11-17,martes,11:14,Centro,Plaza Altabrisa,98,1.3,9.3,23,si,4.78,24.44,
+2026-11-17,martes,11:56,Plaza Altabrisa,Itzimna,62,0.7,5.3,16,si,5.0,24.44,
+2026-11-17,martes,12:25,Itzimna,Kanasin,83,1.8,6.7,17,si,4.92,24.44,
+2026-11-17,martes,13:07,Kanasin,Chuburna,79,1.9,5.5,20,si,4.94,24.44,
+2026-11-17,martes,13:39,Chuburna,Fracc. del Parque,77,2.6,4.9,17,si,4.57,24.44,
+2026-11-18,miercoles,07:07,Las Americas,Pacabtun,111,1.1,10.1,30,si,4.86,24.35,
+2026-11-18,miercoles,07:43,Pacabtun,Paseo de Montejo,76,2.5,5.3,18,si,4.72,24.35,
+2026-11-18,miercoles,08:22,Paseo de Montejo,Caucel,109,2.8,9.3,29,si,4.66,24.35,
+2026-11-18,miercoles,09:01,Caucel,Centro,100,0.9,9.6,22,si,4.88,24.35,
+2026-11-18,miercoles,09:34,Centro,Plaza Altabrisa,84,1.8,7.9,21,no,4.8,24.35,recogida lejos
+2026-11-18,miercoles,09:37,Centro,Paseo de Montejo,45,0.7,2.1,8,si,4.8,24.35,
+2026-11-18,miercoles,09:52,Paseo de Montejo,Caucel,87,1.5,9.0,20,si,4.85,24.35,
+2026-11-18,miercoles,10:29,Caucel,Las Americas,53,1.6,4.3,14,si,4.77,24.35,
+2026-11-18,miercoles,11:00,Las Americas,Centro,109,1.0,10.9,25,no,4.68,24.35,
+2026-11-18,miercoles,11:03,Las Americas,Centro,118,1.9,13.2,32,no,4.84,24.35,
+2026-11-18,miercoles,11:05,Las Americas,Paseo de Montejo,102,2.2,9.8,22,no,4.76,24.35,
+2026-11-18,miercoles,11:09,Las Americas,Altabrisa,94,1.9,9.4,23,no,5.0,24.35,zona lejana sin regreso
+2026-11-18,miercoles,11:13,Las Americas,Altabrisa,65,0.5,5.9,17,si,4.7,24.35,
+2026-11-18,miercoles,11:46,Altabrisa,Altabrisa,39,1.5,1.8,7,si,4.85,24.35,
+2026-11-18,miercoles,12:09,Altabrisa,Altabrisa,51,3.2,3.5,11,no,4.71,24.35,
+2026-11-18,miercoles,12:10,Altabrisa,Las Americas,70,1.4,6.4,15,no,4.84,24.35,recogida lejos
+2026-11-18,miercoles,12:12,Altabrisa,Francisco de Montejo,80,1.2,6.2,15,si,4.96,24.35,
+2026-11-18,miercoles,12:55,Francisco de Montejo,Aeropuerto,97,1.2,6.6,17,si,4.56,24.35,propina $30
+2026-11-18,miercoles,13:22,Aeropuerto,Pacabtun,75,2.5,2.6,12,si,4.78,24.35,
+2026-11-18,miercoles,13:51,Pacabtun,Temozon Norte,76,2.4,5.9,22,si,4.92,24.35,
+2026-11-19,jueves,07:07,Las Americas,Aeropuerto,112,1.3,7.3,26,si,4.89,24.47,
+2026-11-19,jueves,08:01,Aeropuerto,Caucel,124,0.7,7.8,25,si,4.92,24.47,
+2026-11-19,jueves,08:39,Caucel,Aeropuerto,115,1.6,7.0,23,si,4.79,24.47,
+2026-11-19,jueves,09:20,Aeropuerto,Francisco de Montejo,90,2.7,5.8,15,si,4.75,24.47,
+2026-11-19,jueves,09:56,Francisco de Montejo,Kanasin,55,1.5,3.4,9,si,4.8,24.47,
+2026-11-19,jueves,10:20,Kanasin,Altabrisa,55,3.4,3.5,13,no,4.75,24.47,recogida lejos
+2026-11-19,jueves,10:24,Kanasin,Altabrisa,65,1.2,6.3,15,no,4.82,24.47,
+2026-11-19,jueves,10:25,Kanasin,Las Americas,76,1.8,6.5,15,no,5.0,24.47,zona lejana sin regreso
+2026-11-19,jueves,10:28,Kanasin,Aeropuerto,68,3.0,2.7,10,si,4.9,24.47,
+2026-11-19,jueves,11:01,Aeropuerto,Centro,103,1.2,8.4,19,si,4.8,24.47,
+2026-11-19,jueves,11:36,Centro,Aeropuerto,102,2.4,7.7,17,si,4.62,24.47,
+2026-11-19,jueves,12:07,Aeropuerto,Caucel,127,2.3,9.6,25,si,4.62,24.47,
+2026-11-19,jueves,12:53,Caucel,Aeropuerto,104,1.6,6.9,18,si,4.83,24.47,
+2026-11-19,jueves,13:37,Aeropuerto,Centro,106,1.5,6.7,22,si,4.76,24.47,
+2026-11-19,jueves,14:15,Centro,Juan Pablo II,121,1.1,10.2,31,si,5.0,24.47,
+2026-11-19,jueves,15:07,Juan Pablo II,Centro,80,2.3,8.4,22,si,4.63,24.47,
+2026-11-19,jueves,15:51,Centro,Altabrisa,78,0.5,8.0,19,si,5.0,24.47,
+2026-11-19,jueves,16:34,Altabrisa,Centro,77,2.7,7.2,18,no,4.85,24.47,recogida lejos
+2026-11-19,jueves,16:37,Altabrisa,Temozon Norte,75,3.0,7.4,20,no,4.65,24.47,
+2026-11-19,jueves,16:40,Altabrisa,Chuburna,62,2.7,5.6,16,no,4.98,24.47,recogida lejos
+2026-11-19,jueves,16:41,Altabrisa,Caucel,87,1.4,8.7,22,si,4.76,24.47,
+2026-11-20,viernes,11:20,Centro,Kanasin,90,3.3,8.7,23,no,4.92,24.17,zona lejana sin regreso
+2026-11-20,viernes,11:23,Centro,Aeropuerto,96,3.5,6.8,18,no,4.82,24.17,tarifa baja
+2026-11-20,viernes,11:25,Centro,Cholul,128,1.6,14.3,34,no,4.85,24.17,
+2026-11-20,viernes,11:27,Centro,Altabrisa,73,1.5,7.4,17,no,4.87,24.17,
+2026-11-20,viernes,11:30,Centro,Itzimna,64,2.4,4.8,13,si,4.72,24.17,
+2026-11-20,viernes,12:11,Itzimna,Juan Pablo II,82,0.9,6.9,19,si,4.79,24.17,
+2026-11-20,viernes,12:51,Juan Pablo II,Aeropuerto,93,2.8,5.0,12,si,4.73,24.17,
+2026-11-20,viernes,13:14,Aeropuerto,Itzimna,102,1.7,5.1,20,si,4.79,24.17,
+2026-11-20,viernes,13:55,Itzimna,Aeropuerto,94,0.9,4.3,16,si,4.72,24.17,
+2026-11-20,viernes,14:31,Aeropuerto,Temozon Norte,118,1.6,6.7,23,si,4.77,24.17,
+2026-11-20,viernes,15:10,Temozon Norte,Paseo de Montejo,101,1.5,10.0,24,no,4.83,24.17,recogida lejos
+2026-11-20,viernes,15:13,Temozon Norte,Las Americas,82,2.8,8.0,21,si,4.88,24.17,
+2026-11-20,viernes,15:55,Las Americas,Francisco de Montejo,99,3.4,9.9,22,no,4.66,24.17,tarifa baja
+2026-11-20,viernes,15:58,Las Americas,Francisco de Montejo,83,2.9,7.5,18,no,4.7,24.17,recogida lejos
+2026-11-20,viernes,16:00,Las Americas,Aeropuerto,121,1.2,9.5,24,si,4.64,24.17,
+2026-11-20,viernes,16:40,Aeropuerto,Itzimna,88,1.4,6.0,15,si,4.89,24.17,
+2026-11-20,viernes,17:18,Itzimna,Altabrisa,66,1.9,5.7,14,no,4.74,24.17,zona lejana sin regreso
+2026-11-20,viernes,17:21,Itzimna,Paseo de Montejo,53,2.6,3.3,10,si,4.89,24.17,
+2026-11-20,viernes,17:53,Paseo de Montejo,Centro,45,3.3,2.1,9,no,4.86,24.17,tarifa baja
+2026-11-20,viernes,17:57,Paseo de Montejo,Francisco de Montejo,88,1.3,7.7,19,si,4.84,24.17,propina $20
+2026-11-20,viernes,18:36,Francisco de Montejo,Las Americas,109,0.4,7.9,25,si,4.82,24.17,
+2026-11-20,viernes,19:23,Las Americas,Juan Pablo II,138,1.4,10.1,32,si,4.76,24.17,
+2026-11-20,viernes,20:07,Juan Pablo II,Garcia Gineres,124,2.6,8.7,26,si,4.94,24.17,
+2026-11-20,viernes,20:54,Garcia Gineres,Aeropuerto,120,1.1,6.0,20,si,4.59,24.17,
+2026-11-21,sabado,11:05,Temozon Norte,Temozon Norte,54,2.0,3.9,10,no,4.85,24.28,zona lejana sin regreso
+2026-11-21,sabado,11:08,Temozon Norte,Temozon Norte,52,0.5,3.7,12,si,4.91,24.28,
+2026-11-21,sabado,11:27,Temozon Norte,Altabrisa,65,0.8,6.4,15,no,4.65,24.28,
+2026-11-21,sabado,11:28,Temozon Norte,Plaza Altabrisa,73,1.2,7.0,16,no,4.82,24.28,tarifa baja
+2026-11-21,sabado,11:31,Temozon Norte,Temozon Norte,58,0.8,3.9,12,si,5.0,24.28,
+2026-11-21,sabado,11:50,Temozon Norte,Paseo de Montejo,91,2.9,8.9,22,no,4.82,24.28,recogida lejos
+2026-11-21,sabado,11:53,Temozon Norte,Altabrisa,85,3.4,9.1,21,no,4.63,24.28,
+2026-11-21,sabado,11:54,Temozon Norte,Aeropuerto,107,0.7,7.5,20,si,4.9,24.28,
+2026-11-21,sabado,12:26,Aeropuerto,Centro,97,2.2,6.4,19,si,4.67,24.28,
+2026-11-21,sabado,13:08,Centro,Plaza Altabrisa,110,1.9,9.1,29,si,5.0,24.28,
+2026-11-21,sabado,14:07,Plaza Altabrisa,Centro,101,3.4,8.0,27,no,4.96,24.28,recogida lejos
+2026-11-21,sabado,14:08,Plaza Altabrisa,Francisco de Montejo,77,2.4,5.9,19,no,4.76,24.28,recogida lejos
+2026-11-21,sabado,14:10,Plaza Altabrisa,Caucel,87,1.5,6.3,20,si,4.99,24.28,
+2026-11-21,sabado,14:48,Caucel,Francisco de Montejo,68,1.6,4.9,16,si,5.0,24.28,
+2026-11-21,sabado,15:17,Francisco de Montejo,Altabrisa,65,2.6,6.2,15,no,4.82,24.28,
+2026-11-21,sabado,15:18,Francisco de Montejo,Altabrisa,76,2.6,6.2,15,no,4.8,24.28,zona lejana sin regreso
+2026-11-21,sabado,15:19,Francisco de Montejo,Aeropuerto,92,1.5,5.5,17,si,4.97,24.28,
+2026-11-21,sabado,15:53,Aeropuerto,Paseo de Montejo,89,3.0,5.5,13,si,4.74,24.28,
+2026-11-21,sabado,16:36,Paseo de Montejo,Fracc. del Parque,77,2.7,6.8,19,si,4.65,24.28,
+2026-11-21,sabado,17:16,Fracc. del Parque,Francisco de Montejo,86,2.9,8.4,20,no,4.82,24.28,tarifa baja
+2026-11-21,sabado,17:19,Fracc. del Parque,Temozon Norte,66,1.0,5.8,16,si,4.91,24.28,
+2026-11-21,sabado,18:00,Temozon Norte,Centro,160,2.6,12.5,39,si,5.0,24.28,
+2026-11-21,sabado,18:54,Centro,Aeropuerto,124,2.8,6.9,21,si,4.68,24.28,
+2026-11-21,sabado,19:39,Aeropuerto,Pacabtun,100,2.1,4.5,17,si,4.84,24.28,
+2026-11-21,sabado,20:17,Pacabtun,Aeropuerto,108,3.4,3.8,15,no,4.88,24.28,zona lejana sin regreso
+2026-11-21,sabado,20:20,Pacabtun,Kanasin,96,2.3,5.9,19,si,4.82,24.28,propina $30
+2026-11-21,sabado,20:48,Kanasin,Caucel,132,0.5,8.2,25,si,4.72,24.28,
+2026-11-22,domingo,10:02,Centro,Kanasin,91,2.3,8.6,20,no,4.68,24.12,
+2026-11-22,domingo,10:03,Centro,Temozon Norte,91,0.4,9.7,25,si,4.81,24.12,
+2026-11-22,domingo,10:39,Temozon Norte,Aeropuerto,103,3.2,7.8,19,no,4.83,24.12,recogida lejos
+2026-11-22,domingo,10:40,Temozon Norte,Fracc. del Parque,82,1.6,7.4,20,no,4.95,24.12,zona lejana sin regreso
+2026-11-22,domingo,10:44,Temozon Norte,Altabrisa,89,0.7,8.9,22,no,4.66,24.12,recogida lejos
+2026-11-22,domingo,10:47,Temozon Norte,Francisco de Montejo,72,1.4,5.9,17,si,4.99,24.12,
+2026-11-22,domingo,11:26,Francisco de Montejo,Caucel,100,2.8,9.4,24,no,4.98,24.12,tarifa baja
+2026-11-22,domingo,11:27,Francisco de Montejo,Paseo de Montejo,90,1.6,8.5,20,si,4.69,24.12,
+2026-11-22,domingo,12:06,Paseo de Montejo,Centro,46,3.0,2.0,7,no,4.82,24.12,recogida lejos
+2026-11-22,domingo,12:10,Paseo de Montejo,Paseo de Montejo,58,3.0,4.0,11,no,4.88,24.12,recogida lejos
+2026-11-22,domingo,12:14,Paseo de Montejo,Paseo de Montejo,45,0.9,1.9,8,si,4.79,24.12,
+2026-11-22,domingo,12:29,Paseo de Montejo,Garcia Gineres,49,3.2,2.8,8,no,4.6,24.12,
+2026-11-22,domingo,12:32,Paseo de Montejo,Altabrisa,75,3.1,7.4,18,no,5.0,24.12,
+2026-11-22,domingo,12:34,Paseo de Montejo,Paseo de Montejo,47,0.5,2.1,8,si,4.77,24.12,
+2026-11-22,domingo,13:01,Paseo de Montejo,Garcia Gineres,54,0.5,2.1,11,si,4.76,24.12,
+2026-11-22,domingo,13:26,Garcia Gineres,Kanasin,106,0.8,8.1,24,si,4.81,24.12,
+2026-11-22,domingo,13:57,Kanasin,Centro,103,1.8,8.7,29,si,4.94,24.12,
+2026-11-22,domingo,14:50,Centro,Altabrisa,104,2.7,8.0,25,si,4.85,24.12,
+2026-11-22,domingo,15:38,Altabrisa,Cholul,85,0.8,8.6,20,no,4.83,24.12,zona lejana sin regreso
+2026-11-22,domingo,15:42,Altabrisa,Itzimna,89,2.9,8.4,22,no,4.66,24.12,zona lejana sin regreso
+2026-11-22,domingo,15:45,Altabrisa,Aeropuerto,91,2.4,6.4,16,si,4.77,24.12,
+2026-11-22,domingo,16:21,Aeropuerto,Garcia Gineres,79,1.8,4.3,12,si,4.93,24.12,
