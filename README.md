@@ -111,14 +111,5 @@ En las 3 semanas simuladas acepté 294 de 486 ofertas (60.5%). Cobré $26,200, g
 
 **Qué haría con esto:** en vez de rechazar todo lo que no llegue a $10/km, aceptaría desde $8/km, buscaría viajes al aeropuerto y trabajaría más en la noche.
 
-## Lo que sigue
-
-- Registrar mis viajes reales unas semanas y volver a correr todo con esos datos.
-- Medir cuántos km por litro hace mi carro de verdad.
-- Contar también el tiempo esperando entre viajes, para sacar la ganancia por hora de todo el turno.
-- Subir el archivo `.pbix` del tablero.
-- Más adelante, una app en Android que lea la oferta en la pantalla y me enseñe SÍ o NO sin tocar la app de conductor.
-
----
 
 Saúl Emmanuel Ramírez Canché · Mérida, Yucatán
