@@ -1,17 +1,3 @@
--- preguntas_negocio.sql
--- Preguntas que me hago como conductor y la consulta que las contesta.
--- Base: datos/viajes.db (la crea analisis/preparar_datos.py), tabla "viajes".
--- Ojo: los datos son SIMULADOS (3 semanas, 486 ofertas), no son viajes reales.
---
--- Como mido las cosas:
---   ganancia_neta  = tarifa - gasolina (carro de 13 km/L, supuesto)
---   ganancia/km    = ganancia_neta / (km de recogida + km del viaje)
---   ganancia/hora  = ganancia_neta / horas manejando (recogida + viaje).
---                    No cuenta el tiempo esperando entre viajes.
--- Siempre sumo primero y divido al final, para que los viajes largos pesen lo que deben.
---
--- Para correrlo:  sqlite3 -header -column datos/viajes.db < sql/preguntas_negocio.sql
-
 
 -- 1. Como me fue en general en las 3 semanas?
 SELECT
@@ -36,7 +22,7 @@ GROUP BY hora_num
 ORDER BY hora_num;
 
 
--- 3. Lo mismo pero por bloque del dia (mas facil de leer)
+-- 3. Lo mismo pero por bloque del dia 
 SELECT
     franja_horaria,
     COUNT(*)                                                AS viajes,
