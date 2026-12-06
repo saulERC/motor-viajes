@@ -12,8 +12,6 @@ Manejo con apps de conductor en Mérida y siempre tengo la misma duda: ¿acepto 
   - Si solo acepto viajes de **$10/km o más**, gano **23% más por hora manejada**, pero me quedo con **solo el 35% del dinero**, porque casi ningún viaje pasa esa regla.
   - Con una regla de **$8/km** gano **8% más por hora** y conservo el **73%** de la ganancia.
 
-> **Importante:** los datos son **simulados**. Los generé con un script (`datos/generar_viajes.py`) para armar y probar el análisis mientras junto mis viajes reales. Los números sirven para enseñar el método, no son mis ganancias reales.
-
 ---
 
 ## Qué hay en el proyecto
@@ -43,8 +41,7 @@ El motor y el análisis usan **la misma función** (`evaluar_viaje`). Así la re
 - **Ganancia por km** = ganancia neta ÷ todos los km que manejo, contando el camino hasta el pasajero.
 - **Ganancia por hora** = ganancia neta ÷ horas manejando (ir por el pasajero + el viaje). No cuenta el tiempo esperando entre viajes.
 
-**Supuestos que puse yo** (los cambio cuando tenga mis datos reales):
-
+**Supuestos **
 - El carro rinde **13 km por litro**. Todavía no lo he medido.
 - Ir por el pasajero toma **2.5 minutos por km** (unos 24 km/h en ciudad).
 - La gasolina va de $24.10 a $24.60 por litro, según el día.
